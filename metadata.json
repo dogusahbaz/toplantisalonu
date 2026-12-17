@@ -1,0 +1,6 @@
+{
+  "name": "Toplantı Salonu Rezervasyon Sistemi",
+  "description": "BATIÇİM Toplantı Salonu Rezervasyon Sistemi — AD/LDAP entegreli, SMTP bildirimli ve düşük kaynak tüketimli toplantı salonu yönetim uygulaması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

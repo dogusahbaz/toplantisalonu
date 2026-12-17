@@ -1,10 +1,10 @@
-node_modules
-.next
-out
-.env
-.env.local
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
 *.log
+.env*
+!.env.example
 data/
 logs/
-docs/tmp-*.png
-docs/screen-*.png
