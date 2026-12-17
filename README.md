@@ -5,9 +5,7 @@ Eski `phpScheduleIt v2.0.2` (Windows Server 2008 / PHP / MySQL) uygulamasının 
 ## Öne Çıkan Özellikler ve Kurallar
 
 - **Yalnızca 3 Yetkili Yönetici Giriş Yapabilir:**
-  - `gokhansahbaz@baticim.com.tr`
-  - `nobetcimemur@baticim.com.tr`
-  - `dilerkaplanseren@baticim.com.tr`
+ 
   - Başka hiçbir kullanıcı hesabı oluşturulamaz ve diğer hiçbir e-posta adresi giriş yapamaz.
   - Diğer kullanıcılar takvimi giriş yapmadan **salt-okunur** görüntüleyebilir.
 - **Active Directory (LDAP) + Otomatik SMTP E-posta:**
